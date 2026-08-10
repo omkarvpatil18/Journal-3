@@ -1,5 +1,5 @@
 # Declarative Behavioural Decision Layer + Feasibility-First Scheduling Model
-## Reproducibility Package for Sections 4 and 5
+## Reproducibility Package
 
 Reproducibility package accompanying the paper *"A Governed Enterprise
 Decision Architecture for Autonomous Production Scheduling Under
