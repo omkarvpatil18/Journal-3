@@ -1,1 +1,5 @@
-clingo>=5.8.0
+clingo==5.8.3
+numpy
+pandas
+scipy
+
