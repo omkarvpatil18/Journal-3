@@ -1,64 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below, and cite the accompanying paper."
-title: "Reproducibility Package: A Governed Enterprise Decision Architecture for Autonomous Production Scheduling Under Disruption"
+title: "Reproducibility package: A Hybrid Declarative-Heuristic Architecture for Governed Production Rescheduling Under Disruption"
 type: software
 authors:
-  - family-names: "[Author surname]"
-    given-names: "[Author given name]"
-    affiliation: "[Institution]"
-repository-code: "[GitHub URL to be filled in after upload]"
+  - family-names: "Patil"
+    given-names: "Omkar Vishwas"
+    affiliation: "Constructor University Bremen"
+  - family-names: "Fatahi Valilai"
+    given-names: "Omid"
+    affiliation: "Constructor University Bremen"
+    orcid: "https://orcid.org/0000-0001-7087-6946"
+repository-code: "https://github.com/omkarvpatil18/Journal-3"
 license: MIT
-version: 1.0.0
-date-released: "2026-08-10"
+version: 2.0.0
+date-released: "2026-12-17"
 preferred-citation:
   type: article
-  title: "A Governed Enterprise Decision Architecture for Autonomous Production Scheduling Under Disruption"
+  title: "A Hybrid Declarative-Heuristic Architecture for Governed Production Rescheduling Under Disruption"
   authors:
-    - family-names: "[Author surname]"
-      given-names: "[Author given name]"
-  journal: "[Journal name once accepted]"
-  year: 2026
-references:
-  - type: article
-    authors:
-      - family-names: "Fisher"
-        given-names: "H."
-      - family-names: "Thompson"
-        given-names: "G.L."
-    title: "Probabilistic Learning Combinations of Local Job-Shop Scheduling Rules"
-    year: 1963
-    collection-title: "Industrial Scheduling"
-  - type: article
-    authors:
-      - family-names: "Taillard"
-        given-names: "E."
-    title: "Benchmarks for basic scheduling problems"
-    journal: "European Journal of Operational Research"
-    volume: 64
-    issue: 2
-    start: 278
-    end: 285
-    year: 1993
-    doi: "10.1016/0377-2217(93)90182-M"
-  - type: article
-    authors:
-      - family-names: "Nowicki"
-        given-names: "E."
-      - family-names: "Smutnicki"
-        given-names: "C."
-    title: "A Fast Taboo Search Algorithm for the Job Shop Problem"
-    journal: "Management Science"
-    volume: 42
-    issue: 6
-    start: 797
-    end: 813
-    year: 1996
-  - type: article
-    authors:
-      - family-names: "Roy"
-        given-names: "Bernard"
-      - family-names: "Sussmann"
-        given-names: "Bernard"
-    title: "Les problèmes d'ordonnancement avec contraintes disjonctives"
-    institution: "SEMA"
-    year: 1964
+    - family-names: "Patil"
+      given-names: "Omkar Vishwas"
+    - family-names: "Fatahi Valilai"
+      given-names: "Omid"
+  journal: "International Journal of Production Research (under review)"
+  year: 2027
