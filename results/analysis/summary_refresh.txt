@@ -1,0 +1,30 @@
+rows 13564, scenarios 3391, invalid 0, floor holds in all rows: True
+
+Re-planning at approval time vs applying the stale plan:
+                                               0          1          2          3
+delay_pct_of_cmax                         2.5000     5.0000    10.0000    20.0000
+loss_pct_stale_plan                       0.8424     1.5207     2.9946     5.4500
+loss_pct_refreshed                       -0.2605     0.0370     0.7784     2.2964
+scenarios_with_loss                     967.0000  1422.0000  1879.0000  2205.0000
+loss_recovered_pct                      116.9883    97.5262    76.7316    60.6038
+value_retained_stale_pct                 88.5604    79.4141    59.5107    26.0201
+value_retained_refreshed_pct            105.0594   100.9460    91.0344    71.0035
+share_refreshed_better_than_plan_at_t     0.1761     0.1702     0.1392     0.1097
+share_refreshed_worse_than_right_shift    0.0032     0.0035     0.0035     0.0029
+mean_refresh_cpu_s                        0.6779     0.6771     0.6724     0.6562
+wilcoxon_p                                0.0000     0.0000     0.0000     0.0000
+
+Loss recovered (%) by timing:
+delay_frac  0.025  0.050  0.100  0.200
+timing                                
+early       261.4  188.2  133.4  101.8
+late          9.5    7.6    6.4    2.2
+mid          71.8   66.9   58.7   43.8
+
+Loss recovered (%) by event_type:
+delay_frac  0.025  0.050  0.100  0.200
+event_type                            
+breakdown   104.2  101.2   83.9   58.7
+delay        72.9   71.5   59.7   48.7
+rush_order  138.4  108.9   83.3   68.4
+shortage     94.7   83.4   66.2   48.6

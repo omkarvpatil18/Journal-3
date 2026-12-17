@@ -1,0 +1,40 @@
+rows 16955, scenarios 3391, invalid 0, plan reproduces stored result: True
+scenarios where the plan improves on right-shift: 2409
+
+Cost of approval delay (all scenarios with a repair or rebuild decision):
+ delay_pct_of_cmax  mean_makespan_loss_pct  share_scenarios_worse  share_late_plan_worse_than_right_shift  value_retained_pct  value_retained_with_fallback_pct  wilcoxon_p_vs_no_delay
+               0.0                  0.0000                 0.0000                                  0.0080            100.0000                          100.0000                     NaN
+               2.5                  0.8424                 0.2852                                  0.0339             89.5369                           90.1469                     0.0
+               5.0                  1.5207                 0.4193                                  0.0528             80.4973                           81.6277                     0.0
+              10.0                  2.9946                 0.5541                                  0.1012             61.1234                           64.4295                     0.0
+              20.0                  5.4500                 0.6503                                  0.1722             28.2141                           36.1740                     0.0
+
+Value retained (%) by event timing and delay (columns = delay as fraction of Cmax):
+delay_frac  0.000  0.025  0.050  0.100  0.200
+timing                                       
+early       100.0   93.0   84.4   66.1   30.7
+late        100.0   85.7   71.0   42.1    1.9
+mid         100.0   87.3   79.8   62.6   34.8
+
+Value retained (%) by event type:
+delay_frac  0.000  0.025  0.050  0.100  0.200
+event_type                                   
+breakdown   100.0   92.8   86.8   66.8   19.9
+delay       100.0   86.7   75.7   56.3   31.8
+rush_order  100.0   89.2   80.3   62.7   34.3
+shortage    100.0   90.2   79.8   54.0    8.3
+
+Approval window (time until plan and right-shift first diverge), % of Cmax:
+count    2464.00
+mean        3.97
+std         6.94
+min         0.00
+10%         0.00
+25%         0.00
+50%         1.37
+75%         4.58
+90%        11.54
+max        62.01
+
+Share of scenarios whose window is at least the delay:
+{'2.5%': np.float64(0.28), '5%': np.float64(0.166), '10%': np.float64(0.087), '20%': np.float64(0.03)}

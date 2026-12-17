@@ -1,0 +1,5 @@
+delay_pct_of_cmax,loss_pct_stale_plan,loss_pct_refreshed,scenarios_with_loss,loss_recovered_pct,value_retained_stale_pct,value_retained_refreshed_pct,share_refreshed_better_than_plan_at_t,share_refreshed_worse_than_right_shift,mean_refresh_cpu_s,wilcoxon_p
+2.5,0.8424,-0.2605,967,116.9883,88.5604,105.0594,0.1761,0.0032,0.6779,0.0
+5.0,1.5207,0.037,1422,97.5262,79.4141,100.946,0.1702,0.0035,0.6771,0.0
+10.0,2.9946,0.7784,1879,76.7316,59.5107,91.0344,0.1392,0.0035,0.6724,0.0
+20.0,5.45,2.2964,2205,60.6038,26.0201,71.0035,0.1097,0.0029,0.6562,0.0

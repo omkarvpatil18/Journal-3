@@ -1,0 +1,33 @@
+baseline la21: seed 5923 -> 1309 (opt 1046), 3.91s
+baseline la22: seed 5514 -> 1210 (opt 927), 3.81s
+baseline la23: seed 6837 -> 1233 (opt 1032), 3.63s
+baseline la24: seed 6609 -> 1351 (opt 935), 3.88s
+baseline la25: seed 5698 -> 1257 (opt 977), 3.87s
+baseline ta04: seed 8634 -> 1661 (opt 1175), 7.6s
+baseline ta05: seed 9306 -> 1689 (opt 1224), 7.6s
+50/1260 scenarios
+100/1260 scenarios
+150/1260 scenarios
+200/1260 scenarios
+250/1260 scenarios
+300/1260 scenarios
+350/1260 scenarios
+400/1260 scenarios
+450/1260 scenarios
+500/1260 scenarios
+550/1260 scenarios
+600/1260 scenarios
+650/1260 scenarios
+700/1260 scenarios
+750/1260 scenarios
+800/1260 scenarios
+850/1260 scenarios
+900/1260 scenarios
+950/1260 scenarios
+1000/1260 scenarios
+1050/1260 scenarios
+1100/1260 scenarios
+1150/1260 scenarios
+1200/1260 scenarios
+1250/1260 scenarios
+done results/results_holdout.csv

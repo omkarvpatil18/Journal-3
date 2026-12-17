@@ -1,0 +1,86 @@
+baseline ft06: seed 170 -> 59 (opt 55), 0.63s
+baseline ft10: seed 3287 -> 1043 (opt 930), 2.08s
+baseline la16: seed 4043 -> 1045 (opt 945), 2.09s
+baseline la17: seed 3767 -> 875 (opt 784), 2.09s
+baseline la18: seed 3949 -> 895 (opt 848), 2.06s
+baseline la19: seed 4364 -> 974 (opt 842), 2.12s
+baseline la20: seed 4322 -> 978 (opt 902), 2.14s
+baseline la36: seed 9425 -> 1750 (opt 1268), 8.63s
+baseline la37: seed 10135 -> 2009 (opt 1397), 8.49s
+baseline la38: seed 8826 -> 1606 (opt 1196), 8.19s
+baseline ta01: seed 9716 -> 1750 (opt 1231), 8.12s
+baseline ta02: seed 9465 -> 1682 (opt 1244), 8.4s
+baseline ta03: seed 9349 -> 1857 (opt 1218), 8.24s
+50/3600 scenarios
+100/3600 scenarios
+150/3600 scenarios
+200/3600 scenarios
+250/3600 scenarios
+300/3600 scenarios
+350/3600 scenarios
+400/3600 scenarios
+450/3600 scenarios
+500/3600 scenarios
+550/3600 scenarios
+600/3600 scenarios
+650/3600 scenarios
+700/3600 scenarios
+750/3600 scenarios
+800/3600 scenarios
+850/3600 scenarios
+900/3600 scenarios
+950/3600 scenarios
+1000/3600 scenarios
+1050/3600 scenarios
+1100/3600 scenarios
+1150/3600 scenarios
+1200/3600 scenarios
+1250/3600 scenarios
+1300/3600 scenarios
+1350/3600 scenarios
+1400/3600 scenarios
+1450/3600 scenarios
+1500/3600 scenarios
+1550/3600 scenarios
+1600/3600 scenarios
+1650/3600 scenarios
+1700/3600 scenarios
+1750/3600 scenarios
+1800/3600 scenarios
+1850/3600 scenarios
+1900/3600 scenarios
+1950/3600 scenarios
+2000/3600 scenarios
+2050/3600 scenarios
+2100/3600 scenarios
+2150/3600 scenarios
+2200/3600 scenarios
+2250/3600 scenarios
+2300/3600 scenarios
+2350/3600 scenarios
+2400/3600 scenarios
+2450/3600 scenarios
+2500/3600 scenarios
+2550/3600 scenarios
+2600/3600 scenarios
+2650/3600 scenarios
+2700/3600 scenarios
+2750/3600 scenarios
+2800/3600 scenarios
+2850/3600 scenarios
+2900/3600 scenarios
+2950/3600 scenarios
+3000/3600 scenarios
+3050/3600 scenarios
+3100/3600 scenarios
+3150/3600 scenarios
+3200/3600 scenarios
+3250/3600 scenarios
+3300/3600 scenarios
+3350/3600 scenarios
+3400/3600 scenarios
+3450/3600 scenarios
+3500/3600 scenarios
+3550/3600 scenarios
+3600/3600 scenarios
+done results/results_revised.csv

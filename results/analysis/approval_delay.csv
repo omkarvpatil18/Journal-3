@@ -1,0 +1,6 @@
+delay_pct_of_cmax,mean_makespan_loss_pct,share_scenarios_worse,share_late_plan_worse_than_right_shift,value_retained_pct,value_retained_with_fallback_pct,wilcoxon_p_vs_no_delay
+0.0,0.0,0.0,0.008,100.0,100.0,
+2.5,0.8424,0.2852,0.0339,89.5369,90.1469,0.0
+5.0,1.5207,0.4193,0.0528,80.4973,81.6277,0.0
+10.0,2.9946,0.5541,0.1012,61.1234,64.4295,0.0
+20.0,5.45,0.6503,0.1722,28.2141,36.174,0.0

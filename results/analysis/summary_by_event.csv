@@ -1,0 +1,5 @@
+event_type,policy,rebuild_greedy,rebuild_vns,repair_greedy,repair_vns,right_shift
+breakdown,4.04,28.89,5.97,7.19,4.03,8.43
+delay,4.75,29.5,6.46,7.36,4.73,9.02
+rush_order,9.76,34.33,9.76,16.76,8.08,28.1
+shortage,1.18,25.27,2.64,3.32,1.04,5.11

@@ -1,0 +1,9 @@
+paired rows 13564, invalid control schedules 0
+plan with 2x budget at t vs 1x: better in 18.5% of scenarios, mean 0.56% lower makespan
+
+Refresh at approval (1x + 1x budget) vs plan with 2x budget applied late (value kept relative to the 2x plan):
+ delay_pct  refresh_better  tie  control_better  mean_makespan_advantage_of_refresh_pct  value_kept_control_pct  value_kept_refresh_pct  wilcoxon_p
+       2.5             811 2370             210                                  0.5618                 89.4773                 96.6102         0.0
+       5.0            1106 2150             135                                  0.9582                 80.7513                 92.8276         0.0
+      10.0            1393 1936              62                                  1.6844                 61.7289                 83.7132         0.0
+      20.0            1532 1851               8                                  2.5301                 29.9925                 65.2932         0.0

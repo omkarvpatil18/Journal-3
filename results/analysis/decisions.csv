@@ -1,0 +1,8 @@
+event_type,decision,autonomous
+breakdown,continue,60
+breakdown,repair,840
+delay,continue,39
+delay,repair,861
+rush_order,rebuild,900
+shortage,continue,110
+shortage,repair,790
