@@ -1,0 +1,22 @@
+[
+ {
+  "doc": 4500001,
+  "version": 2,
+  "reason": "E2 repair"
+ },
+ {
+  "doc": 4500002,
+  "version": 3,
+  "reason": "E3 repair"
+ },
+ {
+  "doc": 4500003,
+  "version": 4,
+  "reason": "E4 repair"
+ },
+ {
+  "doc": 4500004,
+  "version": 5,
+  "reason": "E4b repair"
+ }
+]

@@ -1,0 +1,345 @@
+[
+ {
+  "seq": 1,
+  "event_id": "E1",
+  "activity": "A1 receive",
+  "source": "MES shop-floor terminal",
+  "occurred": 30,
+  "received": 30,
+  "type": "delay"
+ },
+ {
+  "seq": 2,
+  "event_id": "E1",
+  "activity": "A1 facts",
+  "schedule_version": 1,
+  "violates_availability": false,
+  "degrades": false,
+  "right_shift_makespan": 79,
+  "pre_disruption_makespan": 79
+ },
+ {
+  "seq": 3,
+  "event_id": "E1",
+  "activity": "A2 decision",
+  "severity": 4,
+  "rules_fired": [],
+  "outcome": "continue"
+ },
+ {
+  "seq": 4,
+  "event_id": "E1",
+  "activity": "A3/A4 schedule",
+  "method": "keep",
+  "makespan": 79
+ },
+ {
+  "seq": 5,
+  "event_id": "E1",
+  "activity": "A5 decision",
+  "outcome": "autonomous"
+ },
+ {
+  "seq": 6,
+  "event_id": "E1",
+  "activity": "A6 skipped",
+  "detail": "schedule kept, no ERP update"
+ },
+ {
+  "seq": 7,
+  "event_id": "E1",
+  "activity": "A7 closed",
+  "trigger_event_id": "E1"
+ },
+ {
+  "seq": 8,
+  "event_id": "E2",
+  "activity": "A1 receive",
+  "source": "machine controller m5",
+  "occurred": 11,
+  "received": 11,
+  "type": "breakdown"
+ },
+ {
+  "seq": 9,
+  "event_id": "E2",
+  "activity": "A1 facts",
+  "schedule_version": 1,
+  "violates_availability": true,
+  "degrades": true,
+  "right_shift_makespan": 90,
+  "pre_disruption_makespan": 79
+ },
+ {
+  "seq": 10,
+  "event_id": "E2",
+  "activity": "A2 decision",
+  "severity": 10,
+  "rules_fired": [
+   "availability",
+   "degradation",
+   "severity"
+  ],
+  "outcome": "repair"
+ },
+ {
+  "seq": 11,
+  "event_id": "E2",
+  "activity": "A3/A4 schedule",
+  "method": "repair (VNS)",
+  "makespan": 71
+ },
+ {
+  "seq": 12,
+  "event_id": "E2",
+  "activity": "A5 decision",
+  "outcome": "autonomous"
+ },
+ {
+  "seq": 13,
+  "event_id": "E2",
+  "activity": "A6 system exception",
+  "attempt": 1,
+  "detail": "ERP not reachable (simulated)",
+  "action": "retry"
+ },
+ {
+  "seq": 14,
+  "event_id": "E2",
+  "activity": "A6 ERP update",
+  "attempt": 2,
+  "erp_document": 4500001,
+  "new_schedule_version": 2,
+  "makespan": 71
+ },
+ {
+  "seq": 15,
+  "event_id": "E2",
+  "activity": "A7 closed",
+  "trigger_event_id": "E2"
+ },
+ {
+  "seq": 16,
+  "event_id": "E3",
+  "activity": "A1 receive",
+  "source": "ERP sales order",
+  "occurred": 20,
+  "received": 20,
+  "type": "rush_order"
+ },
+ {
+  "seq": 17,
+  "event_id": "E3",
+  "activity": "A1 facts",
+  "schedule_version": 1,
+  "violates_availability": false,
+  "degrades": true,
+  "right_shift_makespan": 92,
+  "pre_disruption_makespan": 79
+ },
+ {
+  "seq": 18,
+  "event_id": "E3",
+  "activity": "A2 decision",
+  "severity": 9,
+  "rules_fired": [
+   "degradation",
+   "severity"
+  ],
+  "outcome": "repair"
+ },
+ {
+  "seq": 19,
+  "event_id": "E3",
+  "activity": "A3/A4 schedule",
+  "method": "repair (VNS)",
+  "makespan": 67
+ },
+ {
+  "seq": 20,
+  "event_id": "E3",
+  "activity": "A5 decision",
+  "outcome": "autonomous"
+ },
+ {
+  "seq": 21,
+  "event_id": "E3",
+  "activity": "A6 ERP update",
+  "attempt": 1,
+  "erp_document": 4500002,
+  "new_schedule_version": 3,
+  "makespan": 67
+ },
+ {
+  "seq": 22,
+  "event_id": "E3",
+  "activity": "A7 closed",
+  "trigger_event_id": "E3"
+ },
+ {
+  "seq": 23,
+  "event_id": "E4",
+  "activity": "A1 receive",
+  "source": "machine controller m5",
+  "occurred": 11,
+  "received": 11,
+  "type": "breakdown"
+ },
+ {
+  "seq": 24,
+  "event_id": "E4",
+  "activity": "A1 facts",
+  "schedule_version": 1,
+  "violates_availability": true,
+  "degrades": true,
+  "right_shift_makespan": 90,
+  "pre_disruption_makespan": 79
+ },
+ {
+  "seq": 25,
+  "event_id": "E4",
+  "activity": "A2 decision",
+  "severity": 12,
+  "rules_fired": [
+   "availability",
+   "degradation",
+   "severity"
+  ],
+  "outcome": "repair"
+ },
+ {
+  "seq": 26,
+  "event_id": "E4",
+  "activity": "A3/A4 schedule",
+  "method": "repair (VNS)",
+  "makespan": 71
+ },
+ {
+  "seq": 27,
+  "event_id": "E4",
+  "activity": "A5 decision",
+  "outcome": "human_approval"
+ },
+ {
+  "seq": 28,
+  "event_id": "E4",
+  "activity": "A5 approval requested",
+  "approval_window": 0,
+  "deadline": 16,
+  "interim": "right-shifted schedule stays in force"
+ },
+ {
+  "seq": 29,
+  "event_id": "E4",
+  "activity": "A5 approval received",
+  "reply_at": 14,
+  "outcome": "approved",
+  "approved_plan_applied": 71,
+  "replanned_at_approval": 71,
+  "floor_holds": true
+ },
+ {
+  "seq": 30,
+  "event_id": "E4",
+  "activity": "A6 ERP update",
+  "attempt": 1,
+  "erp_document": 4500003,
+  "new_schedule_version": 4,
+  "makespan": 71
+ },
+ {
+  "seq": 31,
+  "event_id": "E4",
+  "activity": "A7 closed",
+  "trigger_event_id": "E4"
+ },
+ {
+  "seq": 32,
+  "event_id": "E4b",
+  "activity": "A1 receive",
+  "source": "machine controller m5",
+  "occurred": 11,
+  "received": 11,
+  "type": "breakdown"
+ },
+ {
+  "seq": 33,
+  "event_id": "E4b",
+  "activity": "A1 facts",
+  "schedule_version": 1,
+  "violates_availability": true,
+  "degrades": true,
+  "right_shift_makespan": 90,
+  "pre_disruption_makespan": 79
+ },
+ {
+  "seq": 34,
+  "event_id": "E4b",
+  "activity": "A2 decision",
+  "severity": 12,
+  "rules_fired": [
+   "availability",
+   "degradation",
+   "severity"
+  ],
+  "outcome": "repair"
+ },
+ {
+  "seq": 35,
+  "event_id": "E4b",
+  "activity": "A3/A4 schedule",
+  "method": "repair (VNS)",
+  "makespan": 71
+ },
+ {
+  "seq": 36,
+  "event_id": "E4b",
+  "activity": "A5 decision",
+  "outcome": "human_approval"
+ },
+ {
+  "seq": 37,
+  "event_id": "E4b",
+  "activity": "A5 approval requested",
+  "approval_window": 0,
+  "deadline": 16,
+  "interim": "right-shifted schedule stays in force"
+ },
+ {
+  "seq": 38,
+  "event_id": "E4b",
+  "activity": "A5 approval lapsed",
+  "outcome": "right-shift kept"
+ },
+ {
+  "seq": 39,
+  "event_id": "E4b",
+  "activity": "A6 ERP update",
+  "attempt": 1,
+  "erp_document": 4500004,
+  "new_schedule_version": 5,
+  "makespan": 90
+ },
+ {
+  "seq": 40,
+  "event_id": "E4b",
+  "activity": "A7 closed",
+  "trigger_event_id": "E4b"
+ },
+ {
+  "seq": 41,
+  "event_id": "E5",
+  "activity": "A1 receive",
+  "source": "machine controller (unknown)",
+  "occurred": 25,
+  "received": 25,
+  "type": "breakdown"
+ },
+ {
+  "seq": 42,
+  "event_id": "E5",
+  "activity": "A1 business exception",
+  "detail": "machine m9 not in machine master",
+  "routed_to": "human work queue"
+ }
+]
